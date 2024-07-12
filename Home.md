@@ -10,6 +10,9 @@ This project was a research project, where our goal was to design a model to cre
   4. Chatgpt
 
 # How to run: 
+ 1. Locate the main.py file and edit the line 34 to feed the input video. 
+ 2. It has finished running the main.py, copy the result from the terminal.
+ 3. Now, run the project.py file on Google Collab and use the input as the result acquired from the main.py
 
 
 
